@@ -1,0 +1,11 @@
+:root {
+  --body-bg: #f5f7fb;
+  --card-bg: #ffffff;
+}
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--body-bg);
+  color: #222;
+}
+h1 { margin-bottom: 8px; }
